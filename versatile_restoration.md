@@ -29,4 +29,4 @@ minute!
 
 ....S....S....S....S....S..`
 
-**WARNING**: interrupts are not working. Idle is still the default function, which just fakes an hw timer event to let the periodic scheduler do its job.
+**WARNING**: interrupts are not working. Idle is still the default function (see main.c), which just fakes an hw timer event to let the periodic scheduler do its job.
