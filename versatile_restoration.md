@@ -1,6 +1,7 @@
 * Goal: make arch-versatile work as a new ARM machine.
 
-task-uart works:
+task-uart works, bathos-mcuio on versatile can be run by qemu-system-arm. A new target (run_versatile) has
+been added to the arch-arm Makefile:
 
 `make clean
 
